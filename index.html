@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: sans-serif;
+        }
+        .register{
+            min-height: 100v;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f8f9fc;
+            padding: 20px;
+        }
+
+        .register__container{
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        .register__title{font-size: 32px; color: #333; margin-bottom: 10px;}
+        .register__subtitle{font-size: 15px; color: #666; margin-bottom: 30px;}
+
+        .register__form{
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .register__input{
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .register__input:focus{border-color: royalblue;}
+
+        .register__btn{
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .register__btn--primary{
+            background-color: royalblue;
+            color: white;
+        }
+
+        .register__btn--primary:hover{background-color: rgb(7, 82, 168);}
+
+        .register__login{margin-top: 20px; font-size: 14px; color: #666;}
+        .register__link{color: royalblue; text-decoration: none; font-weight: bold;}
+        .register__link:hover{text-decoration: underline;}
+    </style>
+</head>
+<body>
+    <section class="register">
+        <div class="register__container">
+            <h1 class="register__title">Sign Up</h1>
+            <p class="register__subtitle">Create your account to get started.</p>
+
+            <form action="" class="register__form">
+                <input type="text" class="register__input" placeholder="Name">
+                <input type="email" class="register__input" placeholder="Enter your Email...">
+                <input type="password" class="register__input" placeholder="Enter your Password...">
+
+                <button class="register__btn register__btn--primary" type="submit">Register</button>
+            </form>
+
+            <p class="register__login">
+                Already have an account? <a href="#" class="register__link">Sign In</a>
+            </p>
+        </div>
+    </section>
+</body>
+</html>
